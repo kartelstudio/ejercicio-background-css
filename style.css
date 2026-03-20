@@ -1,0 +1,133 @@
+:root {--charcoal-brown: #1f271bff;
+--tropical-teal: #28afb0ff;
+--royal-gold: #f4d35eff;
+--sandy-brown: #ee964bff;
+--sandy-brown-2: #f0a05bff}
+
+.seccion-1 {
+  background-color: var(--royal-gold);
+  color: var(--charcoal-brown);
+  background-image: url(img/pexels-alec-28742872.jpg);
+  background-repeat: no-repeat;
+     height: 600px;
+     border:5px solid red;
+     background-position: center;
+     background-size:cover ;
+     background-attachment: fixed;
+}
+
+p{
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    margin: 20px;
+    color: white;
+    border: black 2px solid;
+}
+
+.primero {
+    font-size: 30px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    margin: 20px;
+    color: black;
+}
+
+.segundo {
+    font-size: 30px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    margin: 20px;
+    color: green;
+}
+
+.tercero {
+    font-size: 30px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    margin: 20px;
+    color: blue;
+}
+
+.button_1 {
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    margin: 20px;
+    padding: 10px;
+    background-image: linear-gradient(to right, #fdc830, #f37335);
+}
+
+.button_2 {
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    margin: 20px;
+    padding: 10px;
+    background-image: linear-gradient(to right, #36d1dc, #5b86e5);
+}
+
+.button_3 {
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    margin: 20px;
+    padding: 10px;
+    background-image: linear-gradient(to right, #ff512f, #dd2476);
+}
+
+.seccion-2 {
+  background-color: var(--royal-gold);
+  color: var(--charcoal-brown);
+  background-image: url(img/pexels-nico-marin-703142244-26045790.jpg);
+  background-repeat: no-repeat;
+     height: 600px;
+     border:5px solid red;
+     background-position: center;
+     background-size:cover ;
+     background-attachment: fixed;
+}
+
+.seccion-3 {
+  background-color: var(--royal-gold);
+  color: var(--charcoal-brown);
+  background-image: url(img/pexels-fernando-silva-2157007356-35620441\ \(1\).jpg);
+  background-repeat: no-repeat;
+     height: 600px;
+     border:5px solid red;
+     background-position: center;
+     background-size:cover ;
+     background-attachment: fixed; }
+
+.parrafo-1 {
+    font-size: 25px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    margin: 20px;
+    color: white;
+    border: black 2px solid;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 10px;
+}
+
+.parrafo-2 {
+    font-size: 25px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    margin: 20px;
+    color: rgb(243, 0, 0);
+    border: black 2px solid;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 10px;
+}
+
+.parrafo-3 {
+    font-size: 25px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    margin: 20px;
+    color: rgb(0, 255, 13);
+    border: black 2px solid;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 10px;
+}
